@@ -1,5 +1,7 @@
 # Self-Learning Agent Setup
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ssap-pa-self-learning-agent-setup-27211e0e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ssap-pa-self-learning-agent-setup-27211e0e)
+
 [![test](https://github.com/ssap-pa/self-learning-agent-setup/actions/workflows/test.yml/badge.svg)](https://github.com/ssap-pa/self-learning-agent-setup/actions/workflows/test.yml)
 <a href="https://www.producthunt.com/posts/feedback-memory?embed=true&utm_source=badge-featured&utm_medium=badge" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1266394&theme=light" alt="feedback-memory on Product Hunt" width="250" height="54"></a>
 
